@@ -1,4 +1,4 @@
-# math-mcp (Python)
+# Math MCP
 
 A tiny **Math MCP** server (Python) with precise decimal math. Streams over **Streamable HTTP** at `/mcp`.
 

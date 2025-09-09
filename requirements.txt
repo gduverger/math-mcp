@@ -1,0 +1,2 @@
+# Official MCP Python SDK + CLI helpers
+mcp[cli]>=1.13.0
